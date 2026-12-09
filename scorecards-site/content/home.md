@@ -216,9 +216,9 @@ Alongside the scores, the tool provides remediation prompts to help you **fix pr
 
 ### The checks
 
-##### The checks collect together security best practises and industry standards
+##### The checks collect together security best practices and industry standards.
 
-The riskiness of each vulnerability is based on how easy it is to exploit. For example if something can be exploited via a pull request, we consider that a high risk. There are currently 18 checks made across 3 themes: holistic security practises, source code risk assessment and build process risk assessment.
+Each check has a risk level that reflects how easily an attacker could take advantage of the issue it detects. For example, a workflow that lets someone with no write access run untrusted code by opening a pull request can pose a high risk. There are currently 18 checks made across 3 themes: holistic security practices, source code risk assessment and build process risk assessment.
 
 You can learn more about the scoring criteria, risks, and remediation suggestions for each check in the [detailed documentation](https://github.com/ossf/scorecard/blob/main/docs/checks.md).
 
